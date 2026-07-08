@@ -1,2 +1,2 @@
 # Alert-investigations
-Real alert analysis various security incidents.
+Real-world alert analysis for various security incidents.
